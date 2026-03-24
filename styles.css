@@ -26,7 +26,11 @@ body {
   font-family: Georgia, "Times New Roman", serif;
   color: var(--text);
   background:
-    radial-gradient(circle at top left, rgba(255, 255, 255, 0.65), transparent 28%),
+    radial-gradient(
+      circle at top left,
+      rgba(255, 255, 255, 0.65),
+      transparent 28%
+    ),
     linear-gradient(135deg, var(--bg) 0%, #efe4d4 48%, var(--bg-accent) 100%);
 }
 
@@ -74,7 +78,7 @@ a {
 
 .eyebrow {
   margin: 0 0 12px;
-  font-size: 0.82rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -116,7 +120,9 @@ li + li {
   color: #fff;
   background: var(--button);
   border-radius: 999px;
-  transition: background-color 160ms ease, transform 160ms ease;
+  transition:
+    background-color 160ms ease,
+    transform 160ms ease;
 }
 
 .awc-link-contact:hover,
